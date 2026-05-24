@@ -36,7 +36,7 @@ export default function HeroSection() {
     <section id="hero" className="hero" aria-label="כותרת ראשית">
 
       <video className="hero-video" autoPlay muted loop playsInline aria-hidden="true">
-        <source src="/סרטון הירו .mp4" type="video/mp4" />
+        <source src="/basaradom/hero-video.mp4" type="video/mp4" />
       </video>
 
       <div className="hero-overlay" aria-hidden="true"></div>

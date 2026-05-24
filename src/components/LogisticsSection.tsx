@@ -5,22 +5,22 @@ gsap.registerPlugin(ScrollTrigger)
 
 const b2bCards = [
   {
-    photo: '/מלונותקייטרינג/ChatGPT Image May 20, 2026, 08_18_37 AM (1).png',
-    icon:  '/מלונותקייטרינג/ChatGPT Image May 20, 2026, 08_18_37 AM (4).png',
+    photo: '/basaradom/hospitality/1.png',
+    icon:  '/basaradom/hospitality/4.png',
     title: 'מסעדות',
     desc:  'הבנה מעמיקה של צרכי המטבח המסחרי - כמויות גדולות, עקביות ועמידה בלוחות זמנים.',
     delay: '',
   },
   {
-    photo: '/מלונותקייטרינג/ChatGPT Image May 20, 2026, 08_18_37 AM (2).png',
-    icon:  '/מלונותקייטרינג/ChatGPT Image May 20, 2026, 08_18_37 AM (5).png',
+    photo: '/basaradom/hospitality/2.png',
+    icon:  '/basaradom/hospitality/5.png',
     title: 'מלונות',
     desc:  'פתרונות מותאמים לצרכי מלונות - מנתחים מובחרים לרסטורנט ועד לחדרי אוכל גדולים.',
     delay: 'reveal-d1',
   },
   {
-    photo: '/מלונותקייטרינג/ChatGPT Image May 20, 2026, 08_18_37 AM (3).png',
-    icon:  '/מלונותקייטרינג/ChatGPT Image May 20, 2026, 08_18_37 AM (6).png',
+    photo: '/basaradom/hospitality/3.png',
+    icon:  '/basaradom/hospitality/6.png',
     title: 'קייטרינג',
     desc:  'גמישות מלאה לאירועים - הזמנות מיוחדות, כמויות משתנות ואספקה בזמן לכל אירוע.',
     delay: 'reveal-d2',
@@ -69,7 +69,7 @@ export default function LogisticsSection() {
 
         <div className="logistics-hero reveal">
           <img
-            src="/תמונות לסרטון הירו/5.png"
+            src="/basaradom/hero-images/5.png"
             alt="רכב הפצה ממוקרר של בשר אדום בשקיעה"
             loading="lazy"
           />
@@ -98,7 +98,7 @@ export default function LogisticsSection() {
         <div className="warehouse-row">
           <div className="warehouse-img reveal">
             <img
-              src="/תמונות לסרטון הירו/4.png"
+              src="/basaradom/hero-images/4.png"
               alt="מחסן קירור של בשר אדום עם קופסות ממותגות"
               loading="lazy"
             />

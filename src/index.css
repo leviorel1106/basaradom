@@ -577,7 +577,7 @@ section { scroll-margin-top: var(--header-h); }
 .process-bg {
   position: absolute;
   inset: 0;
-  background-image: url('תמונות לסרטון הירו/34.png');
+  background-image: url('/basaradom/hero-images/10.png');
   background-size: cover;
   background-position: center;
   opacity: 0.07;
@@ -629,10 +629,10 @@ section { scroll-margin-top: var(--header-h); }
 }
 .process-card.has-photo > * { position: relative; z-index: 1; }
 
-.process-card.photo-p1 { background-image: url('סקשיין 4 עקרונות/בחירה מקצועית.png'); }
-.process-card.photo-p2 { background-image: url('סקשיין 4 עקרונות/בקרת איכות.png'); }
-.process-card.photo-p3 { background-image: url('סקשיין 4 עקרונות/שרשרת קירור.png'); }
-.process-card.photo-p4 { background-image: url('סקשיין 4 עקרונות/הפצה לעסקים.png'); }
+.process-card.photo-p1 { background-image: url('/basaradom/principles/professional-selection.png'); }
+.process-card.photo-p2 { background-image: url('/basaradom/principles/quality-control.png'); }
+.process-card.photo-p3 { background-image: url('/basaradom/principles/cold-chain.png'); }
+.process-card.photo-p4 { background-image: url('/basaradom/principles/distribution.png'); }
 
 .process-num {
   font-family: var(--font-display);
@@ -959,7 +959,7 @@ section { scroll-margin-top: var(--header-h); }
 .cta-banner-bg {
   position: absolute;
   inset: 0;
-  background-image: url('תמונות לסרטון הירו/1.png');
+  background-image: url('/basaradom/hero-images/1.png');
   background-size: cover;
   background-position: center 30%;
   filter: brightness(0.25) grayscale(30%);

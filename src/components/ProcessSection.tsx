@@ -128,7 +128,7 @@ export default function ProcessSection() {
         </div>
 
         <div className="process-image-strip reveal">
-          <img src="/תמונות לסרטון הירו/34.png" alt="נתח בשר פרימיום של בשר אדום" loading="lazy" />
+          <img src="/basaradom/hero-images/10.png" alt="נתח בשר פרימיום של בשר אדום" loading="lazy" />
           <div className="process-image-strip-overlay">
             <span className="t-label">הניסיון שלנו מדבר בעד עצמו</span>
           </div>

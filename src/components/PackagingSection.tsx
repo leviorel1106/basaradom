@@ -2,15 +2,15 @@ import { useRef, useState } from 'react'
 import gsap from 'gsap'
 
 const beefCuts = [
-  { id: 'sirloin',  label: 'סינטה',          img: '/אנימצית פרה/ChatGPT Image May 20, 2026, 01_06_53 AM (8).png',  foodImg: '/חלקים של הפרה/ChatGPT Image May 20, 2026, 03_07_28 PM (1).png', desc: 'נתח גב עליון רך ועדין, עם שיוש מאוזן ומרקם עסיסי. מתאים לסטייקים ולצלייה מהירה.' },
-  { id: 'ribeye',   label: 'אנטריקוט',        img: '/אנימצית פרה/ChatGPT Image May 20, 2026, 01_06_47 AM (4).png',  foodImg: '/חלקים של הפרה/ChatGPT Image May 20, 2026, 03_07_29 PM (4).png', desc: 'נתח עסיסי עם שיוש גבוה וטעם בשרי מודגש. בחירה קלאסית לסטייקים איכותיים.' },
-  { id: 'filet',    label: 'פילה',            img: '/אנימצית פרה/ChatGPT Image May 20, 2026, 01_06_54 AM (9).png',  foodImg: '/חלקים של הפרה/ChatGPT Image May 20, 2026, 03_07_28 PM (2).png', desc: 'נתח רך במיוחד, נקי ועדין. מתאים למנות פרימיום, צריבה קצרה והגשה מדויקת.' },
-  { id: 'ribs',     label: 'צלעות',           img: '/אנימצית פרה/ChatGPT Image May 20, 2026, 01_06_48 AM (5).png',  foodImg: '/חלקים של הפרה/ChatGPT Image May 20, 2026, 03_07_30 PM (6).png', desc: 'נתח עשיר בטעם עם שומן טבעי ומרקם מלא. מתאים לצלייה, עישון ובישול ארוך.' },
-  { id: 'shoulder', label: 'כתף',             img: '/אנימצית פרה/ChatGPT Image May 20, 2026, 01_06_46 AM (3).png',  foodImg: '/חלקים של הפרה/ChatGPT Image May 20, 2026, 03_07_30 PM (8).png', desc: 'נתח יציב ורב-שימושי, מתאים לבישול, צלייה איטית, טחינה ועבודה מקצועית.' },
-  { id: 'neck',     label: 'צוואר',           img: '/אנימצית פרה/ChatGPT Image May 20, 2026, 01_06_45 AM (2).png',  foodImg: '/חלקים של הפרה/ChatGPT Image May 20, 2026, 03_07_30 PM (7).png', desc: 'נתח בעל טעם עמוק ומרקם עשיר. מתאים לבישול ארוך, טחינה, תבשילים וקדרות.' },
-  { id: 'brisket',  label: 'חזה / בריסקט',   img: '/אנימצית פרה/ChatGPT Image May 20, 2026, 01_06_50 AM (6).png',  foodImg: '/חלקים של הפרה/ChatGPT Image May 20, 2026, 03_07_30 PM (9).png', desc: 'נתח עמוק ועשיר, מתאים לעישון, בישול ארוך ופריסה אחרי ריכוך מלא.' },
-  { id: 'asado',    label: 'אסאדו / שפונדרה', img: '/אנימצית פרה/ChatGPT Image May 20, 2026, 01_06_52 AM (7).png',  foodImg: '/חלקים של הפרה/ChatGPT Image May 20, 2026, 03_07_29 PM (5).png', desc: 'נתח עמוק ועשיר, עם שכבות שומן וטעם חזק. מתאים לעישון, צלייה איטית ובישול ארוך.' },
-  { id: 'shank',    label: 'שוק / שריר',      img: '/אנימצית פרה/ChatGPT Image May 20, 2026, 01_06_56 AM (10).png', foodImg: '/חלקים של הפרה/ChatGPT Image May 20, 2026, 03_07_29 PM (3).png', desc: 'נתח עשיר בטעם, מתאים לבישול ארוך, קדירות, צירים ותבשילים עמוקים.' },
+  { id: 'sirloin',  label: 'סינטה',          img: '/basaradom/cow-animation/8.png',  foodImg: '/basaradom/cow-parts/1.png', desc: 'נתח גב עליון רך ועדין, עם שיוש מאוזן ומרקם עסיסי. מתאים לסטייקים ולצלייה מהירה.' },
+  { id: 'ribeye',   label: 'אנטריקוט',        img: '/basaradom/cow-animation/4.png',  foodImg: '/basaradom/cow-parts/4.png', desc: 'נתח עסיסי עם שיוש גבוה וטעם בשרי מודגש. בחירה קלאסית לסטייקים איכותיים.' },
+  { id: 'filet',    label: 'פילה',            img: '/basaradom/cow-animation/9.png',  foodImg: '/basaradom/cow-parts/2.png', desc: 'נתח רך במיוחד, נקי ועדין. מתאים למנות פרימיום, צריבה קצרה והגשה מדויקת.' },
+  { id: 'ribs',     label: 'צלעות',           img: '/basaradom/cow-animation/5.png',  foodImg: '/basaradom/cow-parts/6.png', desc: 'נתח עשיר בטעם עם שומן טבעי ומרקם מלא. מתאים לצלייה, עישון ובישול ארוך.' },
+  { id: 'shoulder', label: 'כתף',             img: '/basaradom/cow-animation/3.png',  foodImg: '/basaradom/cow-parts/8.png', desc: 'נתח יציב ורב-שימושי, מתאים לבישול, צלייה איטית, טחינה ועבודה מקצועית.' },
+  { id: 'neck',     label: 'צוואר',           img: '/basaradom/cow-animation/2.png',  foodImg: '/basaradom/cow-parts/7.png', desc: 'נתח בעל טעם עמוק ומרקם עשיר. מתאים לבישול ארוך, טחינה, תבשילים וקדרות.' },
+  { id: 'brisket',  label: 'חזה / בריסקט',   img: '/basaradom/cow-animation/6.png',  foodImg: '/basaradom/cow-parts/9.png', desc: 'נתח עמוק ועשיר, מתאים לעישון, בישול ארוך ופריסה אחרי ריכוך מלא.' },
+  { id: 'asado',    label: 'אסאדו / שפונדרה', img: '/basaradom/cow-animation/7.png',  foodImg: '/basaradom/cow-parts/5.png', desc: 'נתח עמוק ועשיר, עם שכבות שומן וטעם חזק. מתאים לעישון, צלייה איטית ובישול ארוך.' },
+  { id: 'shank',    label: 'שוק / שריר',      img: '/basaradom/cow-animation/10.png', foodImg: '/basaradom/cow-parts/3.png', desc: 'נתח עשיר בטעם, מתאים לבישול ארוך, קדירות, צירים ותבשילים עמוקים.' },
 ]
 
 const DEFAULT_CUT = 'sirloin'

@@ -37,7 +37,7 @@ export default function StorySection() {
 
         <div className="story-image reveal">
           <img
-            src="/תמונות לסרטון הירו/ChatGPT Image May 17, 2026, 01_49_59 PM (5).png"
+            src="/basaradom/hero-images/9.png"
             alt="שף מקצועי של בשר אדום בוחן נתח בשר באריזת ואקום"
             loading="lazy"
           />
